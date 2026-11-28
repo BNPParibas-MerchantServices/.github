@@ -8,7 +8,7 @@
 **Payments, split payments and consumer financing from BNP Paribas - in one plugin for PrestaShop, WooCommerce and Magento 2.**
 
 [![PrestaShop](https://img.shields.io/badge/PrestaShop-available-00915A?style=flat-square&logo=prestashop&logoColor=white)](https://github.com/BNPParibas-MerchantServices/MerchantServices-Prestashop-plugin)
-[![WooCommerce](https://img.shields.io/badge/WooCommerce-coming%20soon-96588A?style=flat-square&logo=woocommerce&logoColor=white)](https://github.com/BNPParibas-MerchantServices/MerchantServices-WooCommerce-plugin)
+[![WooCommerce](https://img.shields.io/badge/WooCommerce-available-00915A?style=flat-square&logo=woocommerce&logoColor=white)](https://github.com/BNPParibas-MerchantServices/MerchantServices-WooCommerce-plugin)
 [![Magento 2](https://img.shields.io/badge/Magento%202-coming%20soon-EE672F?style=flat-square&logo=magento&logoColor=white)](https://github.com/BNPParibas-MerchantServices/MerchantServices-Magento2-plugin)
 
 [English](#-one-brand-one-plugin) · [Français](#-en-français) · [Documentation](https://docs.merchant-services.bnpparibas)
@@ -44,7 +44,7 @@ The **All-in-One plugin** brings that promise to your back-office. Instead of on
 | Repository | Platform | Status |
 |---|---|---|
 | [MerchantServices-Prestashop-plugin](https://github.com/BNPParibas-MerchantServices/MerchantServices-Prestashop-plugin) | PrestaShop | ✅ Available — [download](https://github.com/BNPParibas-MerchantServices/MerchantServices-Prestashop-plugin/releases/latest) |
-| [MerchantServices-WooCommerce-plugin](https://github.com/BNPParibas-MerchantServices/MerchantServices-WooCommerce-plugin) | WooCommerce / WordPress | 🟡 Coming soon |
+| [MerchantServices-WooCommerce-plugin](https://github.com/BNPParibas-MerchantServices/MerchantServices-WooCommerce-plugin) | WooCommerce / WordPress | ✅ Available — [download](https://github.com/BNPParibas-MerchantServices/MerchantServices-WooCommerce-plugin/releases/latest) |
 | [MerchantServices-Magento2-plugin](https://github.com/BNPParibas-MerchantServices/MerchantServices-Magento2-plugin) | Magento 2 | 🟡 Coming soon |
 
 ⭐ Star or watch a repository to be notified of new releases.
@@ -92,7 +92,7 @@ Le **plugin All-in-One** décline cette promesse dans votre back-office. Au lieu
 | Dépôt | Plateforme | Statut |
 |---|---|---|
 | [MerchantServices-Prestashop-plugin](https://github.com/BNPParibas-MerchantServices/MerchantServices-Prestashop-plugin) | PrestaShop | ✅ Disponible — [télécharger](https://github.com/BNPParibas-MerchantServices/MerchantServices-Prestashop-plugin/releases/latest) |
-| [MerchantServices-WooCommerce-plugin](https://github.com/BNPParibas-MerchantServices/MerchantServices-WooCommerce-plugin) | WooCommerce / WordPress | 🟡 Bientôt disponible |
+| [MerchantServices-WooCommerce-plugin](https://github.com/BNPParibas-MerchantServices/MerchantServices-WooCommerce-plugin) | WooCommerce / WordPress | ✅ Disponible — [télécharger](https://github.com/BNPParibas-MerchantServices/MerchantServices-WooCommerce-plugin/releases/latest) |
 | [MerchantServices-Magento2-plugin](https://github.com/BNPParibas-MerchantServices/MerchantServices-Magento2-plugin) | Magento 2 | 🟡 Bientôt disponible |
 
 ⭐ Ajoutez une étoile ou suivez un dépôt pour être prévenu des nouvelles versions.
